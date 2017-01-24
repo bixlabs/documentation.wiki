@@ -64,10 +64,12 @@ and to run the test:
 ### How to do the deployment
 
 Explain here how to do a deployment to X server, please include all the necesary details like: 
-* sofware needed and its version.
-* commands in order to upload the server.
+* Instance minimum and recommended requirements.
+* sofware needed and its version (like linux, git, etc)
+* ssh key configuration to pull the repo.
+* commands in order to start the server or script.
 * all configuration files that are needed to be correctly created and specified.
-* Ids or dependences of external tools like cloudinary.
+* explain .env configuration (and Ids or dependences of external tools like cloudinary)
 * DNS needed configurations
 * SSL support configuration
 
