@@ -61,3 +61,16 @@ and to run the test:
     cd /tests/e2e
     protractor app.js
 
+### How to do the deployment
+
+Explain here how to do a deployment to X server, please include all the necesary details like: 
+* sofware needed and its version.
+* commands in order to upload the server.
+* all configuration files that are needed to be correctly created and specified.
+* Ids or dependences of external tools like cloudinary.
+* DNS needed configurations
+* SSL support configuration
+
+Please also if you are aware of some issue that has happened, please include that too.
+
+#### As an example:
