@@ -1,5 +1,3 @@
-# ReadMe how to
-
 #### This documents aims to describe the list of topics that every readme file should have.
 
 ## Topics
