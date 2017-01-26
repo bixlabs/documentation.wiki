@@ -21,6 +21,7 @@ Whatever our library will be logging must be under the correct namespace (in thi
 
 When printing data we must find a way to pretty print it, the [Debug](https://www.npmjs.com/package/debug) library does have a way to accomplish this we just need to check their documentation for this part.
 
+```javascript
 const debug = require('debug')('my-module');
 debug('Debugging in my-module level');
 
@@ -33,6 +34,6 @@ debug('Debugging in my multiple level log');
 $ DEBUG=my-multiple.level.log node app.js
 // > my-multiple.level.log Debugging in my multiple level log +0ms
 Pretty simple and pretty straightforward.
-
+```
 References
 [Node.JS logging tutorial](https://blog.risingstack.com/node-js-logging-tutorial/)
