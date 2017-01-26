@@ -2,3 +2,4 @@ Welcome to the Module's Documentation.
 
 1. [How To Readme](https://github.com/bixlabs/documentation/wiki/ReadMe-how-to)
 2. [Logging Strategy for Node Modules](https://github.com/bixlabs/documentation/wiki/Logging-Strategy-For-Node-Modules)
+3. [JavaScript Style Guide (Airbnb)](https://github.com/airbnb/javascript)
