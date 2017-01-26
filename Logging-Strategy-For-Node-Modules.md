@@ -1,4 +1,4 @@
-This document is intended to explain what to use and how to use it to perform a successful logging approach when creating Node Modules.
+This document is intended to explain what to use and how to perform a successful logging approach when creating Node Modules.
 
 ### Why log to the console in the first place?
 Simple answer to a simple question, logging helps a lot when things go wrong and we need to investigate what exactly went wrong, It's possible that in order to see the problem we need to have vision inside of what happening on a library that we are using (in this case we are talking about a Node.js environment, so our libraries will be node modules).
