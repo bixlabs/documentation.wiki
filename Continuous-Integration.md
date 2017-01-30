@@ -2,6 +2,12 @@ In this document, we'll explain how to setup a continuous integration tools usin
 
 CircleCI automatically infers many settings from the code and also you can create a circle.yml file on the project's root.
 
+### Add project
+
+CircleCI have an awesome integration with Github, in order to add a project just go to https://circleci.com/, login with your GitHub account, go to **Add Projects** and follow the instructions
+
+![Add Projects view](http://i.imgur.com/BvyY9bl.png)
+
 By default, CircleCI will run the test on every commit that you push
 
 **Node.js configuration sample**
