@@ -76,9 +76,9 @@ module.exports = function() {
 
   this.Then("the variable should contain $n", function(number, callback) {
     if (variable != parseInt(number))
-      throw new Error('Variable should contain ' + number +
+      var err = new Error('Variable should contain ' + number +
         ' but it contains ' + variable + '.');
-    callback();
+    callback(err);
   });
 };
 ```
