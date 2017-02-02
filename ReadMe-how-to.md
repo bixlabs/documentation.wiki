@@ -7,11 +7,12 @@
 * Installation guide
 * How to run the tests
 * How to do the deployment
-* Code Style
-* Development process
-* Branches
-* Pull requests
-* Versinong process
+* How to contribute:
+  * Code Style
+  * Development process
+  * Branches
+  * Pull requests
+  * Versinong process
 * Summary of the technologies used in the project
 
 > Please keep this file updated!
