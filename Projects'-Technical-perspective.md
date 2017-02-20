@@ -16,7 +16,7 @@ Testing involves the execution of component or the whole system to evaluate one 
 - Performs its functions within acceptable time
 
 ## Test coverage
-Is a measure to describe the degree to which the source code is executed when a particular test suite runs, measured as a percentage, highter values sugges it has a lower chance of containin undetected bugs
+Is a measure to describe the degree to which the source code is executed when a particular test suite runs, measured as a percentage, highter values suggest it has a lower chance of containin undetected bugs
 
 ## Build
 the process of building, it coordinates and control the correct order of execution of the phases to run a project in the desired environment
