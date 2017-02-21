@@ -6,6 +6,24 @@ A set of techniques to keep projects on good shape and trying to keep the techni
 Code linting is a type of static analysis that is frequently used to find problematic patterns or code that doesn't adhere to certain style guidelines
 
 ### [Eslint][1]
+This utility allow check code based on a set of [rules][2], there's some ways to defined rules for a specific project but often we'll use `.eslintrc` files, files within the following content
+
+```json
+{
+    "rules": {
+        "semi": ["error", "always"],
+        "quotes": ["error", "double"]
+    }
+}
+```
+
+We can also reuse prefined set of rules (previously packaged by someone) like
+
+```json
+{
+    "extends": "eslint:recommended"
+}
+```
 
 ## Testing
 Testing involves the execution of component or the whole system to evaluate one or more propecties of interest like
@@ -23,3 +41,4 @@ the process of building, it coordinates and control the correct order of executi
 
 
 [1]: http://eslint.org
+[2]: http://eslint.org/docs/rules/
